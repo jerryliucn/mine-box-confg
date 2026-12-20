@@ -674,6 +674,34 @@
       "ext": "{\"name\":\"金牌\",\"host\":\"https://y2s52n7.com,https://www.sunnafh.com,https://m.sunnafh.com\"}"
     },
     {
+      "key": "gulu",
+      "name": "咕噜|软件",
+      "type": 3,
+      "api": "csp_HBGuLuCAT"
+    },
+    {
+      "key": "wencai",
+      "name": "文才|软件",
+      "type": 3,
+      "api": "csp_HBXinShiXunCAT",
+      "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}"
+    },
+    {
+      "key": "huangya",
+      "name": "黄鸭|软件",
+      "type": 3,
+      "api": "csp_HBHuangYaCAT"
+    },
+    {
+      "key": "jumi",
+      "name": "剧迷|软件",
+      "type": 3,
+      "api": "csp_HBJumiTvCAT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "xiqudd",
       "name": "戏曲多多|戏曲",
       "type": 3,
@@ -980,6 +1008,26 @@
       "type": 3,
       "api": "csp_HBcms10CAT",
       "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "modu",
+      "name": "魔都|网站",
+      "type": 3,
+      "api": "csp_HBcms10CAT",
+      "ext": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "zhinan",
+      "name": "指南|网站",
+      "type": 3,
+      "api": "csp_HBZhiNanCAT",
+      "ext": "https://4kzn.cc"
+    },
+    {
+      "key": "ikanbot",
+      "name": "爱看|网站",
+      "type": 3,
+      "api": "csp_HBIkanBotCAT"
     },
     {
       "key": "xifan",
